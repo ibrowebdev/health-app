@@ -1,0 +1,26 @@
+Patients List
++------------------------------------------------+
+| [Create Patient] [Search]                      |
++------------------------------------------------+
+| PAT-0001 | John Doe    | +254 7... | Dr. Smith |
+| PAT-0002 | Jane Roe    | +254 7... | Dr. Jane  |
++------------------------------------------------+
+
+Patient Details
++------------------------------------------------+
+| Patient Info                 | Medical History     |
+| Name: John Doe              | 2025-10-01 - Visit  |
+| PAT-0001                    | Complaint: Headache |
+| Assigned Dr: Dr. Smith      | Diagnosis: Migraine |
++------------------------------------------------+
+
+New Medical Record
++------------------------------------------------+
+| Patient: John Doe (PAT-0001)                 |
+| Complaint: [text]                            |
+| Diagnosis: [text]                            |
+| Notes: [textarea]                            |
+| Visit Date: [date]  Visit Time: [time]      |
+| Drugs: [Select drug] [dosage] [frequency]    |
+| [+ Add drug] [Save] [Cancel]                 |
++------------------------------------------------+
